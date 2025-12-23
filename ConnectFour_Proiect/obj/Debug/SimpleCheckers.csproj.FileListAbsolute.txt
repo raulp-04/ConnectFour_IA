@@ -1,0 +1,10 @@
+R:\FACULTATE\IA\LaboratorIA07\Interfata\C#\bin\Debug\SimpleCheckers.exe.config
+R:\FACULTATE\IA\LaboratorIA07\Interfata\C#\bin\Debug\SimpleCheckers.exe
+R:\FACULTATE\IA\LaboratorIA07\Interfata\C#\bin\Debug\SimpleCheckers.pdb
+R:\FACULTATE\IA\LaboratorIA07\Interfata\C#\obj\Debug\SimpleCheckers.csproj.AssemblyReference.cache
+R:\FACULTATE\IA\LaboratorIA07\Interfata\C#\obj\Debug\SimpleCheckers.MainForm.resources
+R:\FACULTATE\IA\LaboratorIA07\Interfata\C#\obj\Debug\SimpleCheckers.Properties.Resources.resources
+R:\FACULTATE\IA\LaboratorIA07\Interfata\C#\obj\Debug\SimpleCheckers.csproj.GenerateResource.cache
+R:\FACULTATE\IA\LaboratorIA07\Interfata\C#\obj\Debug\SimpleCheckers.csproj.CoreCompileInputs.cache
+R:\FACULTATE\IA\LaboratorIA07\Interfata\C#\obj\Debug\SimpleCheckers.exe
+R:\FACULTATE\IA\LaboratorIA07\Interfata\C#\obj\Debug\SimpleCheckers.pdb
