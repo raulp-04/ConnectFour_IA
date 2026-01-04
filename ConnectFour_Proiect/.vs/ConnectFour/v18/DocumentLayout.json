@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\UNI\\4thYear\\IA\\ConnectFour_IA-main\\ConnectFour_Proiect\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FCAE1037-36E1-4686-93D6-DAEA20408B1E}|ConnectFour.csproj|d:\\uni\\4thyear\\ia\\connectfour_ia-main\\connectfour_proiect\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCAE1037-36E1-4686-93D6-DAEA20408B1E}|ConnectFour.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCAE1037-36E1-4686-93D6-DAEA20408B1E}|ConnectFour.csproj|D:\\UNI\\4thYear\\IA\\ConnectFour_IA-main\\ConnectFour_Proiect\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCAE1037-36E1-4686-93D6-DAEA20408B1E}|ConnectFour.csproj|solutionrelative:mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCAE1037-36E1-4686-93D6-DAEA20408B1E}|ConnectFour.csproj|D:\\UNI\\4thYear\\IA\\ConnectFour_IA-main\\ConnectFour_Proiect\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCAE1037-36E1-4686-93D6-DAEA20408B1E}|ConnectFour.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCAE1037-36E1-4686-93D6-DAEA20408B1E}|ConnectFour.csproj|D:\\UNI\\4thYear\\IA\\ConnectFour_IA-main\\ConnectFour_Proiect\\board.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCAE1037-36E1-4686-93D6-DAEA20408B1E}|ConnectFour.csproj|solutionrelative:board.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCAE1037-36E1-4686-93D6-DAEA20408B1E}|ConnectFour.csproj|D:\\UNI\\4thYear\\IA\\ConnectFour_IA-main\\ConnectFour_Proiect\\minimax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCAE1037-36E1-4686-93D6-DAEA20408B1E}|ConnectFour.csproj|solutionrelative:minimax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "D:\\UNI\\4thYear\\IA\\ConnectFour_IA-main\\ConnectFour_Proiect\\MainMenu.cs",
+              "RelativeDocumentMoniker": "MainMenu.cs",
+              "ToolTip": "D:\\UNI\\4thYear\\IA\\ConnectFour_IA-main\\ConnectFour_Proiect\\MainMenu.cs",
+              "RelativeToolTip": "MainMenu.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwEUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T12:01:11.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\UNI\\4thYear\\IA\\ConnectFour_IA-main\\ConnectFour_Proiect\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "D:\\UNI\\4thYear\\IA\\ConnectFour_IA-main\\ConnectFour_Proiect\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:49:37.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\UNI\\4thYear\\IA\\ConnectFour_IA-main\\ConnectFour_Proiect\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\UNI\\4thYear\\IA\\ConnectFour_IA-main\\ConnectFour_Proiect\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:49:29.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Minimax.cs",
+              "DocumentMoniker": "D:\\UNI\\4thYear\\IA\\ConnectFour_IA-main\\ConnectFour_Proiect\\Minimax.cs",
+              "RelativeDocumentMoniker": "Minimax.cs",
+              "ToolTip": "D:\\UNI\\4thYear\\IA\\ConnectFour_IA-main\\ConnectFour_Proiect\\Minimax.cs",
+              "RelativeToolTip": "Minimax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFgAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:46:56.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Board.cs",
+              "DocumentMoniker": "D:\\UNI\\4thYear\\IA\\ConnectFour_IA-main\\ConnectFour_Proiect\\Board.cs",
+              "RelativeDocumentMoniker": "Board.cs",
+              "ToolTip": "D:\\UNI\\4thYear\\IA\\ConnectFour_IA-main\\ConnectFour_Proiect\\Board.cs",
+              "RelativeToolTip": "Board.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:41:26.821Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

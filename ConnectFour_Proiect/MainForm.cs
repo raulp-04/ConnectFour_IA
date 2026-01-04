@@ -15,12 +15,6 @@ using System;
 using System.Drawing;
 using System.Windows.Forms;
 
-/* ce mai trebuie adaugat!!
-    o pagina de inceput pentru a alege 1. DIMENSIUNEA JOCULUI : 6x7 cea mai buna da sa mai bagam 2 asa cum mai exista, 5x6 si un 8x9 sau cv
-    2. si dificultatea AI ului, depth ul minimaxului practic
-    poti doar schimba variabilele row, col pt 1. (grija ca mai are si clasa BOARD tot asa niste variabile row col sa le schimbi si pe alea);si la a doua doar la depth poti umbla
-    in rest e cam gata, mai trb documentatia da aia o rezolvam rapid. (PS am facut eu toate desenele asta asa sa ma laud in pixart)
-*/
 namespace SimpleCheckers
 {
     public partial class MainForm : Form
@@ -28,12 +22,17 @@ namespace SimpleCheckers
         private Board _board;
         private PlayerType _currentPlayer; // om sau calculator
         private Bitmap _imgEmpty, _imgRed, _imgGreen;
-        private const int Rows = 6;
-        private const int Cols = 7;
-        private const int CellSize = 100;
-        public MainForm()
+        private int _rows;
+        private int _cols;
+        private int _searchDepth;
+        private int CellSize = 100;
+        public MainForm(int rows, int cols, int depth)
         {
             InitializeComponent();
+
+            _rows = rows;
+            _cols = cols;
+            _searchDepth = depth;
 
             try
             {
@@ -47,11 +46,11 @@ namespace SimpleCheckers
                 Environment.Exit(1);
             }
 
-            _board = new Board();
+            _board = new Board(_rows, _cols);
             _currentPlayer = PlayerType.None;
 
-            int boardWidth = Cols * CellSize;  
-            int boardHeight = Rows * CellSize; 
+            int boardWidth = _cols * CellSize;  
+            int boardHeight = _rows * CellSize; 
 
             this.pictureBoxBoard.Size = new System.Drawing.Size(boardWidth, boardHeight);
 
@@ -74,12 +73,12 @@ namespace SimpleCheckers
         private void pictureBoxBoard_Paint(object sender, PaintEventArgs e)
         {
             // ... codul de desenare ...
-            for (int x = 0; x < Board.Cols; x++)
+            for (int x = 0; x < _board.Cols; x++)
             {
-                for (int y = 0; y < Board.Rows; y++)
+                for (int y = 0; y < _board.Rows; y++)
                 {
                     int posX = x * CellSize;
-                    int posY = (Board.Rows - 1 - y) * CellSize; // Y inversat pt desenare
+                    int posY = (_board.Rows - 1 - y) * CellSize; // Y inversat pt desenare
 
                     int val = _board.Grid[x, y];
 
@@ -96,13 +95,13 @@ namespace SimpleCheckers
         private void AnimateDrop(int column, int targetRow, PlayerType player)
         {
             Bitmap frameImg = (player == PlayerType.Human) ? _imgGreen : _imgRed;
-            for (int currentY = Rows; currentY >= targetRow; currentY--)
+            for (int currentY = _rows; currentY >= targetRow; currentY--)
             {
                 using (Graphics g = pictureBoxBoard.CreateGraphics())
                 {
                     pictureBoxBoard.Refresh();
                     int screenX = column * CellSize;
-                    int screenY = (Rows - 1 - currentY) * CellSize;
+                    int screenY = (_rows - 1 - currentY) * CellSize;
 
                     g.DrawImage(frameImg, screenX, screenY, CellSize, CellSize);
                 }
@@ -116,7 +115,7 @@ namespace SimpleCheckers
 
             int col = e.X / CellSize;
 
-            if (col >= 0 && col < Cols)
+            if (col >= 0 && col < _cols)
             {
                 int row = _board.GetNextAvailableRow(col);
 
@@ -149,16 +148,18 @@ namespace SimpleCheckers
 
         private void ComputerMove()
         {
-            Board nextBoard = Minimax.FindNextBoard(_board);
+            Application.DoEvents();
+
+            Board nextBoard = Minimax.FindNextBoard(_board, _searchDepth);
 
             if (nextBoard == null) return;
 
             int chosenCol = -1;
             int chosenRow = -1;
 
-            for (int c = 0; c < Cols; c++)
+            for (int c = 0; c < _cols; c++)
             {
-                for (int r = 0; r < Rows; r++)
+                for (int r = 0; r < _rows; r++)
                 {
                     if (_board.Grid[c, r] == 0 && nextBoard.Grid[c, r] == (int)PlayerType.Computer)
                     {
@@ -210,9 +211,16 @@ namespace SimpleCheckers
 
         private void jocNouToolStripMenuItem_Click(object sender, System.EventArgs e)
         {
-            _board = new Board();
-            _currentPlayer = PlayerType.Computer;
-            ComputerMove();
+            //_board = new Board(_rows, _cols);
+            //_currentPlayer = PlayerType.Computer;
+            //ComputerMove();
+
+            this.Close();
+        }
+
+        private void MainForm_Load(object sender, EventArgs e)
+        {
+
         }
 
         private void despreToolStripMenuItem_Click(object sender, EventArgs e)

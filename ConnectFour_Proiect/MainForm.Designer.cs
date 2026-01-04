@@ -47,7 +47,8 @@
             this.ajutorToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
-            this.menuStrip1.Size = new System.Drawing.Size(927, 28);
+            this.menuStrip1.Padding = new System.Windows.Forms.Padding(5, 2, 0, 2);
+            this.menuStrip1.Size = new System.Drawing.Size(742, 24);
             this.menuStrip1.TabIndex = 0;
             this.menuStrip1.Text = "menuStrip1";
             // 
@@ -58,20 +59,20 @@
             this.iesireToolStripMenuItem});
             this.jocToolStripMenuItem.ForeColor = System.Drawing.SystemColors.ControlText;
             this.jocToolStripMenuItem.Name = "jocToolStripMenuItem";
-            this.jocToolStripMenuItem.Size = new System.Drawing.Size(44, 24);
+            this.jocToolStripMenuItem.Size = new System.Drawing.Size(36, 20);
             this.jocToolStripMenuItem.Text = "&Joc";
             // 
             // jocNouToolStripMenuItem
             // 
             this.jocNouToolStripMenuItem.Name = "jocNouToolStripMenuItem";
-            this.jocNouToolStripMenuItem.Size = new System.Drawing.Size(142, 26);
+            this.jocNouToolStripMenuItem.Size = new System.Drawing.Size(115, 22);
             this.jocNouToolStripMenuItem.Text = "Joc &nou";
             this.jocNouToolStripMenuItem.Click += new System.EventHandler(this.jocNouToolStripMenuItem_Click);
             // 
             // iesireToolStripMenuItem
             // 
             this.iesireToolStripMenuItem.Name = "iesireToolStripMenuItem";
-            this.iesireToolStripMenuItem.Size = new System.Drawing.Size(142, 26);
+            this.iesireToolStripMenuItem.Size = new System.Drawing.Size(115, 22);
             this.iesireToolStripMenuItem.Text = "&Iesire";
             this.iesireToolStripMenuItem.Click += new System.EventHandler(this.iesireToolStripMenuItem_Click);
             // 
@@ -81,21 +82,22 @@
             this.despreToolStripMenuItem});
             this.ajutorToolStripMenuItem.ForeColor = System.Drawing.SystemColors.ControlText;
             this.ajutorToolStripMenuItem.Name = "ajutorToolStripMenuItem";
-            this.ajutorToolStripMenuItem.Size = new System.Drawing.Size(64, 24);
+            this.ajutorToolStripMenuItem.Size = new System.Drawing.Size(52, 20);
             this.ajutorToolStripMenuItem.Text = "&Ajutor";
             // 
             // despreToolStripMenuItem
             // 
             this.despreToolStripMenuItem.Name = "despreToolStripMenuItem";
-            this.despreToolStripMenuItem.Size = new System.Drawing.Size(148, 26);
+            this.despreToolStripMenuItem.Size = new System.Drawing.Size(119, 22);
             this.despreToolStripMenuItem.Text = "&Despre...";
             this.despreToolStripMenuItem.Click += new System.EventHandler(this.despreToolStripMenuItem_Click);
             // 
             // pictureBoxBoard
             // 
-            this.pictureBoxBoard.Location = new System.Drawing.Point(213, 63);
+            this.pictureBoxBoard.Location = new System.Drawing.Point(170, 50);
+            this.pictureBoxBoard.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.pictureBoxBoard.Name = "pictureBoxBoard";
-            this.pictureBoxBoard.Size = new System.Drawing.Size(500, 500);
+            this.pictureBoxBoard.Size = new System.Drawing.Size(400, 400);
             this.pictureBoxBoard.TabIndex = 1;
             this.pictureBoxBoard.TabStop = false;
             this.pictureBoxBoard.Paint += new System.Windows.Forms.PaintEventHandler(this.pictureBoxBoard_Paint);
@@ -103,17 +105,19 @@
             // 
             // MainForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.Gray;
-            this.ClientSize = new System.Drawing.Size(927, 600);
+            this.ClientSize = new System.Drawing.Size(742, 480);
             this.Controls.Add(this.pictureBoxBoard);
             this.Controls.Add(this.menuStrip1);
             this.DoubleBuffered = true;
             this.ForeColor = System.Drawing.Color.White;
             this.MainMenuStrip = this.menuStrip1;
+            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "MainForm";
             this.Text = "Connect Four";
+            this.Load += new System.EventHandler(this.MainForm_Load);
             this.menuStrip1.ResumeLayout(false);
             this.menuStrip1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxBoard)).EndInit();

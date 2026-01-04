@@ -18,3 +18,14 @@ R:\FACULTATE\IA\GITHUB_PROIECT_IA\ConnectFour_Proiect\obj\Debug\ConnectFour.cspr
 R:\FACULTATE\IA\GITHUB_PROIECT_IA\ConnectFour_Proiect\obj\Debug\ConnectFour.csproj.CoreCompileInputs.cache
 R:\FACULTATE\IA\GITHUB_PROIECT_IA\ConnectFour_Proiect\obj\Debug\SimpleCheckers.exe
 R:\FACULTATE\IA\GITHUB_PROIECT_IA\ConnectFour_Proiect\obj\Debug\SimpleCheckers.pdb
+D:\UNI\4thYear\IA\ConnectFour_IA-main\ConnectFour_Proiect\obj\Debug\ConnectFour.csproj.AssemblyReference.cache
+D:\UNI\4thYear\IA\ConnectFour_IA-main\ConnectFour_Proiect\obj\Debug\SimpleCheckers.MainForm.resources
+D:\UNI\4thYear\IA\ConnectFour_IA-main\ConnectFour_Proiect\obj\Debug\SimpleCheckers.Properties.Resources.resources
+D:\UNI\4thYear\IA\ConnectFour_IA-main\ConnectFour_Proiect\obj\Debug\ConnectFour.csproj.GenerateResource.cache
+D:\UNI\4thYear\IA\ConnectFour_IA-main\ConnectFour_Proiect\obj\Debug\ConnectFour.csproj.CoreCompileInputs.cache
+D:\UNI\4thYear\IA\ConnectFour_IA-main\ConnectFour_Proiect\obj\Debug\SimpleCheckers.exe
+D:\UNI\4thYear\IA\ConnectFour_IA-main\ConnectFour_Proiect\obj\Debug\SimpleCheckers.pdb
+D:\UNI\4thYear\IA\ConnectFour_IA-main\ConnectFour_Proiect\bin\Debug\SimpleCheckers.exe.config
+D:\UNI\4thYear\IA\ConnectFour_IA-main\ConnectFour_Proiect\bin\Debug\SimpleCheckers.exe
+D:\UNI\4thYear\IA\ConnectFour_IA-main\ConnectFour_Proiect\bin\Debug\SimpleCheckers.pdb
+D:\UNI\4thYear\IA\ConnectFour_IA-main\ConnectFour_Proiect\obj\Debug\SimpleCheckers.MainMenu.resources

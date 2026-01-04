@@ -4,15 +4,14 @@ namespace SimpleCheckers
     public partial class Minimax
     {
         private static Random _rand = new Random();
-        private const int MaxDepth = 6; //ajusteaza pentru dificultate
 
-        public static Board FindNextBoard(Board currentBoard)
+        public static Board FindNextBoard(Board currentBoard, int MaxDepth)
         {
             double bestScore = double.NegativeInfinity;
             Board bestBoard = null;
 
             // generam mutarile posibile pt calc
-            for (int col = 0; col < Board.Cols; col++)
+            for (int col = 0; col < currentBoard.Cols; col++)
             {
                 if (currentBoard.GetNextAvailableRow(col) != -1)
                 {
@@ -49,7 +48,7 @@ namespace SimpleCheckers
             if (isMaximizing)
             {
                 double maxVal = double.NegativeInfinity;
-                for (int col = 0; col < Board.Cols; col++)
+                for (int col = 0; col < board.Cols; col++)
                 {
                     if (board.GetNextAvailableRow(col) != -1)
                     {
@@ -64,7 +63,7 @@ namespace SimpleCheckers
             else
             {
                 double minVal = double.PositiveInfinity;
-                for (int col = 0; col < Board.Cols; col++)
+                for (int col = 0; col < board.Cols; col++)
                 {
                     if (board.GetNextAvailableRow(col) != -1)
                     {
@@ -81,11 +80,13 @@ namespace SimpleCheckers
         {
             double score = 0;
 
+            int centerCol = b.Cols / 2;
+
             // Strategie: preferam centrul tablei
-            for (int r = 0; r < Board.Rows; r++)
+            for (int r = 0; r < b.Rows; r++)
             {
-                if (b.Grid[3, r] == (int)PlayerType.Computer) score += 3;
-                if (b.Grid[3, r] == (int)PlayerType.Human) score -= 3;
+                if (b.Grid[centerCol, r] == (int)PlayerType.Computer) score += 3;
+                if (b.Grid[centerCol, r] == (int)PlayerType.Human) score -= 3;
             }
             score += (_rand.NextDouble() * 2 - 1);
 

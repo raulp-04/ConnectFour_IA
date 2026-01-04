@@ -10,24 +10,29 @@
 
     public class Board
     {
-        public const int Rows = 6;
-        public const int Cols = 7;
+        public int Rows { get; private set; }
+        public int Cols { get; private set; }
 
-        // 0 = Gol, 1 = Human, 2 = Computer
         public int[,] Grid { get; private set; }
 
-        public Board()
+        public Board(int rows, int cols)
         {
-            Grid = new int[Cols, Rows];
+            this.Rows = rows;
+            this.Cols = cols;
+            Grid = new int[Cols, Rows]; 
         }
 
         public Board(int[,] oldGrid)
         {
             Grid = (int[,])oldGrid.Clone();
+            Cols = Grid.GetLength(0);
+            Rows = Grid.GetLength(1);
         }
 
         public int GetNextAvailableRow(int col)
         {
+            if (col < 0 || col >= Cols) return -1;
+
             for (int r = 0; r < Rows; r++)
             {
                 if (Grid[col, r] == 0) return r;
